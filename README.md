@@ -19,8 +19,6 @@ Email: cliffordchivhanga318@gmail.com
 
 More info: https://tonlexianert.com/pages/blog.php
 
-More info: https://aircityshops.com/index.php?url=city/mse_blog
-
 Requires **Python 3** only — zero external dependencies for the core
 library (standard library: `array`, `collections`, `json`, `re`,
 `os`, `time`, `argparse`, `shutil`, `tempfile`). No `pip install`
